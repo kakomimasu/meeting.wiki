@@ -13,4 +13,5 @@ classDiagram
     Router --> UserHandler
     ChatHandler--> Database
     UserHandler--> Database
+    GitHub --> OAuth2Client
 ```
