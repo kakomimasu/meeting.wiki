@@ -1,6 +1,5 @@
 ```mermaid
 classDiagram
-    Router --> Index
     Router --> Signin
     Router --> Signout
     Router --> OAuthCallback
@@ -10,6 +9,8 @@ classDiagram
     Signin --> Database
     Signout --> Database
     Router --> Database
-    Router --> Chat
-    Chat --> Database
+    Router --> ChatHandler
+    Router --> UserHandler
+    ChatHandler--> Database
+    UserHandler--> Database
 ```
